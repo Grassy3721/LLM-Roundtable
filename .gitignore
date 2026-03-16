@@ -1,0 +1,15 @@
+node_modules/
+apps/server/node_modules/
+apps/web/node_modules/
+apps/server/dist/
+apps/web/dist/
+apps/server/data/
+apps/server/data/*.db
+apps/server/data/*.db-wal
+apps/server/data/*.db-shm
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.vscode/
+.DS_Store
